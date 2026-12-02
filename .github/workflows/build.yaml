@@ -21,7 +21,7 @@ jobs:
       - run: bash -n tests/smoke.sh
       - run: shellcheck tests/smoke.sh
       - name: Validate HA metadata
-        uses: frenck/action-addon-linter@a6f5209799381f50d9968f95803bb0f187c3ddbb
+        uses: frenck/action-addon-linter@37159a318f70bf883696bcff110cb0804ee39632
         with:
           path: ./sure
   build:
